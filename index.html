@@ -186,7 +186,7 @@ var USDT_ADDRESS = "TQ6GsnegG3MquDXpPndCGxfreTZApQLt3d"; // your Binance USDT ad
 var USDC_ADDRESS = "0x002ed32619b577a69eba5b82ec5d0f138f26615a"; // your Binance USDC address (BEP20) — confirmed from your screenshot 2026-12-12
 var PAY_COINS = { usdt: { coin: "USDT", network: "TRC20", address: USDT_ADDRESS }, usdc: { coin: "USDC", network: "BEP20", address: USDC_ADDRESS } };
 function payCoin(){ return PAY_COINS[selPay] || PAY_COINS.usdt; }
-var BINANCE_PAY_LINK = ""; // Binance Pay payment link (one-tap, no address shown) — paste his link here to enable
+var BINANCE_PAY_LINK = "https://app.binance.com/uni-qr/Fmh1UUmX"; // Binance Pay payment link (one-tap, no address shown) — paste his link here to enable
 function payLabel(){ return selPay === "pay" ? "Binance Pay" : "Binance " + payCoin().coin + " (" + payCoin().network + ")"; }
 var FORMSPREE_ENDPOINT = ""; // email order notifications — paste your Formspree endpoint here, e.g. "https://formspree.io/f/xxxx". Empty = notifications off. Free plan: 50 orders/month. Safe to publish: an endpoint ID is not a secret.
 var APPS_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbymOYkjMBZINOjeCo3odJwasf-D-SZbw_54dfGcJikDPdI6n8ooIPzf0K_Qi8TtvcVI/exec"; // Google Apps Script relay — deployed Fri 2026-12-11 21:26, runs on salahnachat572@gmail.com. Empty = off.
