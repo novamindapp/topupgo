@@ -171,7 +171,14 @@ function payLabel(){ return "Binance Pay"; }
 // Fixed-amount Request Payment links (amount locked in Binance), keyed by exact total.
 // Fill from his Binance app links, e.g. "4.00": "https://app.binance.com/...".
 // Totals without a fixed link use the general receive link above.
-var FIXED_PAY_LINKS = { "4.00": "https://app.binance.com/uni-qr/request-to-pay?billOrderId=470843450101293056&billType=request_a_payment" }; // 4 USDC request link from his app 2026-12-12
+var FIXED_PAY_LINKS = {
+  "4.00": "https://app.binance.com/uni-qr/request-to-pay?billOrderId=470843450101293056&billType=request_a_payment", // 4 USDC, from his app 2026-12-12
+  "8.00": "https://app.binance.com/uni-qr/request-to-pay?billOrderId=470843563966521344&billType=request_a_payment", // 8 USDC, from his app 2026-12-12
+  "5.25": "https://app.binance.com/uni-qr/request-to-pay?billOrderId=470843658430185472&billType=request_a_payment", // 5.25 USDC, from his app 2026-12-12
+  "3.75": "https://app.binance.com/uni-qr/request-to-pay?billOrderId=470843797854535680&billType=request_a_payment", // 3.75 USDC, from his app 2026-12-12
+  "7.50": "https://app.binance.com/uni-qr/request-to-pay?billOrderId=470843911792443392&billType=request_a_payment", // 7.5 USDC, from his app 2026-12-12
+  "14.50": "https://app.binance.com/uni-qr/request-to-pay?billOrderId=470843993215811584&billType=request_a_payment" // 14.5 USDC, from his app 2026-12-12
+};
 var FORMSPREE_ENDPOINT = ""; // email order notifications — paste your Formspree endpoint here, e.g. "https://formspree.io/f/xxxx". Empty = notifications off. Free plan: 50 orders/month. Safe to publish: an endpoint ID is not a secret.
 var APPS_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbymOYkjMBZINOjeCo3odJwasf-D-SZbw_54dfGcJikDPdI6n8ooIPzf0K_Qi8TtvcVI/exec"; // Google Apps Script relay — deployed Fri 2026-12-11 21:26, runs on salahnachat572@gmail.com. Empty = off.
 // ====== PROFIT — نسبة الربح فوق ثمن الشراء ======
