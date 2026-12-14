@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Gift cards and mobile top-ups, paid in crypto</title>
-<meta name="description" content="Gift cards and mobile top-ups for 20 countries. Pay on Binance, get the code or the recharge on Telegram." />
+<meta name="description" content="Gift cards and mobile top-ups. Pay on Binance, get the code or the recharge on Telegram or WhatsApp." />
 
 <!-- ===========================================================================
      EDIT HERE. Everything on the page comes from this CONFIG block:
@@ -47,7 +47,7 @@ const CONFIG = {
   /* Your WhatsApp username, without the @. It may contain dots. Leave '' to hide the button. */
   whatsappHandle: 'topupgo.pages.dev',
 
-  /* Where customers send USDT or USDC: BSC (BEP20) address. */
+  /* Where customers send USDC: BSC (BEP20) address. */
   binanceAddress: '0x002ed32619b577a69eba5b82ec5d0f138f26615a',
 
   /* One Binance Pay request link per exact USD total. No key = no one-tap link. */
@@ -908,7 +908,7 @@ const CONFIG = {
   <section class="hero">
     <h1>Gift cards and mobile top-ups, paid in crypto</h1>
 
-    <p class="intro">Pick a card or a top-up, choose the country and the amount, then pay the exact total on Binance. Send your order on Telegram or WhatsApp, and your code or recharge arrives as soon as your payment is confirmed.</p>
+    <p class="intro">Pick a card or a top-up, choose the country and the amount, and pay the exact total in USDC. Your code or recharge arrives on Telegram or WhatsApp as soon as your payment is confirmed.</p>
   </section>
 
   <nav class="catstrip" id="catstrip" aria-label="Categories" hidden></nav>
@@ -1051,7 +1051,7 @@ const CONFIG = {
         <div class="refbox">
           <p class="k">Order code</p>
           <p class="v" id="orderCode">-</p>
-          <p class="refhint">Send this code with your order on Telegram, so your payment is matched to it.</p>
+          <p class="refhint">Send this code with your order on Telegram or WhatsApp, so your payment is matched to it.</p>
         </div>
 
         <div class="paytotal">
@@ -1069,7 +1069,7 @@ const CONFIG = {
         <p class="hint hidden" id="phoneHint">The number that receives the recharge.</p>
 
         <div class="field">
-          <label for="contact">Your name or Telegram handle</label>
+          <label for="contact">Your name or handle (Telegram or WhatsApp)</label>
           <input id="contact" type="text" autocomplete="off" placeholder="@yourname" />
         </div>
         <p class="hint">We need it to know who to send the code to.</p>
@@ -1090,22 +1090,22 @@ const CONFIG = {
     <div class="blockhead"><h2>How to buy gift cards and top-ups with crypto</h2></div>
     <ol class="steps">
       <li>Pick the card or the top-up, its country and the amount. The page gives you an order code: keep it.</li>
-      <li>Send the order on Telegram with that code in it. If the Telegram button isn't ready, copy the order text and send it to me.</li>
-      <li>Send the exact total in USDT or USDC to the address below, on BEP20 only.</li>
-      <li>Send the transaction hash (TXID) in the same Telegram chat. That is what matches your payment to your order.</li>
+      <li>Send the order on Telegram or WhatsApp with that code in it. If neither button is ready, copy the order text and send it to me.</li>
+      <li>Send the exact total in USDC to the address below, on BEP20 only.</li>
+      <li>Send the transaction hash (TXID) in the same chat, on Telegram or WhatsApp. That is what matches your payment to your order.</li>
     </ol>
   </section>
 
   <section class="block" id="payment">
-    <div class="blockhead"><div><h2>Pay with USDT or USDC on BEP20</h2><p class="sub">One method for now: Binance, network BSC (BEP20).</p></div></div>
-    <div class="paymarks"><span class="paymark"><span class="dot"></span>Binance</span><span class="paymark"><span class="dot"></span>USDT</span><span class="paymark"><span class="dot"></span>USDC</span></div>
+    <div class="blockhead"><div><h2>Pay with USDC on BEP20</h2><p class="sub">One method for now: Binance, network BSC (BEP20).</p></div></div>
+    <div class="paymarks"><span class="paymark"><span class="dot"></span>Binance</span><span class="paymark"><span class="dot"></span>USDC</span></div>
     <div id="qrWrap">
-      <img class="qr" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAjAAAAIwAQAAAACwimzCAAAChElEQVR4nO3d247rIAxAUfso///LnIeW+BKoisSMPGgjzTRN0RK8WGAg0SY7yr8tCgwMDAwMDAwMDAwMzB9irteHhpt9jqUi0kTd9zapW6tTMDAwJZmrX1geR9//2/3Zr/tVrlutUzAwMCWZyy5fsaPd1/bdR5xn3Y2tgYGBOZm5Zj80N87RMKv6wdbAwMCczEzjjYi4SKN3/BlHnVqdgoGBKcm4eJMjiZ9ZtXfueFa3VqdgYGBKMne80cdP6nI3PeKMVqg2tgYGBuZkRsfzoziasSgzy+HU6hQMDExJRv2qdy9xvdtGNDbDyvVqdQoGBqYko3lvn7jIY7EoR6T4W7VOwcDAlGTCfCqvQsX4oiEe9Ri0tTUwMDAnM+48g0UQ/bjrZnSvVqdgYGBKMhp3DPcSd9z4+dV4N06tTsHAwJRkQr7Yz5R6iec1JY17yN/AwMB8Xd7zqZidaY87VsufdGB8AwMDs1DC8yjimcy870ZdDZW4XlWrUzAwMCUZN74RyXHHzjL4cU1zcYj5FAwMzNcl5W/yefCYq/EZ47giXqtTMDAwJZlwPnw0innd90/ZaqHW1tbAwMCczKTz4ermTzZ68TMon7Vhvx8MDMxCUb+uPT65IBIjjt1hfAMDA7NQpufDn/ts8kkH8jcwMDBLZfJ+hvhkdB3Mojg/BQMDs1gm72d47jWO4xqry/gGBgbmyzJ5P4Mfu1j+2Gdw4oioVqdgYGBKMh+fl94zOC199ztytrYGBgbmZOZjvMlPSo/nqkRYn4KBgVkok/cz5Kei+3Uqn0fe3BoYGJiTmcn7GfReo8p/z7Xxja2BgYE5mZnsv1kttToFAwMDAwMDAwMDAwPzC8x/5mHObdxxBYoAAAAASUVORK5CYII=" alt="QR code for the USDT and USDC BEP20 address" />
+      <img class="qr" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAjAAAAIwAQAAAACwimzCAAAChElEQVR4nO3d247rIAxAUfso///LnIeW+BKoisSMPGgjzTRN0RK8WGAg0SY7yr8tCgwMDAwMDAwMDAwMzB9irteHhpt9jqUi0kTd9zapW6tTMDAwJZmrX1geR9//2/3Zr/tVrlutUzAwMCWZyy5fsaPd1/bdR5xn3Y2tgYGBOZm5Zj80N87RMKv6wdbAwMCczEzjjYi4SKN3/BlHnVqdgoGBKcm4eJMjiZ9ZtXfueFa3VqdgYGBKMne80cdP6nI3PeKMVqg2tgYGBuZkRsfzoziasSgzy+HU6hQMDExJRv2qdy9xvdtGNDbDyvVqdQoGBqYko3lvn7jIY7EoR6T4W7VOwcDAlGTCfCqvQsX4oiEe9Ri0tTUwMDAnM+48g0UQ/bjrZnSvVqdgYGBKMhp3DPcSd9z4+dV4N06tTsHAwJRkQr7Yz5R6iec1JY17yN/AwMB8Xd7zqZidaY87VsufdGB8AwMDs1DC8yjimcy870ZdDZW4XlWrUzAwMCUZN74RyXHHzjL4cU1zcYj5FAwMzNcl5W/yefCYq/EZ47giXqtTMDAwJZlwPnw0innd90/ZaqHW1tbAwMCczKTz4ermTzZ68TMon7Vhvx8MDMxCUb+uPT65IBIjjt1hfAMDA7NQpufDn/ts8kkH8jcwMDBLZfJ+hvhkdB3Mojg/BQMDs1gm72d47jWO4xqry/gGBgbmyzJ5P4Mfu1j+2Gdw4oioVqdgYGBKMh+fl94zOC199ztytrYGBgbmZOZjvMlPSo/nqkRYn4KBgVkok/cz5Kei+3Uqn0fe3BoYGJiTmcn7GfReo8p/z7Xxja2BgYE5mZnsv1kttToFAwMDAwMDAwMDAwPzC8x/5mHObdxxBYoAAAAASUVORK5CYII=" alt="QR code for the USDC BEP20 address" />
       <p class="qrcap">QR for the address below. It opens nothing: it carries the same BEP20 address printed here.</p>
     </div>
-    <p>Scan the code in the Binance app, or copy the address below, and send the exact total in USDT or USDC.</p>
+    <p>Scan the code in the Binance app, or copy the address below, and send the exact total in USDC.</p>
     <div class="payid" id="addrBox">
-      <p class="k">Address for USDT and USDC, BEP20 (BSC) only</p>
+      <p class="k">Address for USDC, BEP20 (BSC) only</p>
       <p class="v" id="payaddr"></p>
       <button type="button" class="btn secondary" id="copyAddr">Copy the address</button>
       <p class="status" id="payStatus" role="status"></p>
@@ -1116,10 +1116,10 @@ const CONFIG = {
       <button type="button" class="btn secondary" id="copyPayId">Copy the Pay ID</button>
     </div>
     <p class="netwarn" id="netWarn">BEP20 only. Funds sent on any other network are lost.</p>
-    <p class="hint hidden" id="handleLine">Or message me on Telegram: <bdi id="handleText"></bdi></p>
+    <p class="hint hidden" id="handleLine">Or message me on Telegram or WhatsApp: <bdi id="handleText"></bdi></p>
     <div class="note">
       <b>How your payment gets confirmed</b>
-      Every order carries its own code. Send the order on Telegram with the code, pay the exact total on BEP20, then send the transaction hash in the same chat. I match the transfer on the code, the amount and the time, and send your gift card code or the recharge in that chat.
+      Every order carries its own code. Send the order on Telegram or WhatsApp with the code, pay the exact total on BEP20, then send the transaction hash in the same chat. I match the transfer on the code, the amount and the time, and send your gift card code or the recharge in that chat.
     </div>
   </section>
 
@@ -1127,7 +1127,7 @@ const CONFIG = {
     <div class="blockhead"><h2>Questions</h2></div>
     <details>
       <summary>How do I get my code?</summary>
-      <p>Send the order on Telegram with your order code, pay the exact total on BEP20, then send the transaction hash in the same chat. Once the transfer shows in Binance, the code or the recharge is sent to you there.</p>
+      <p>Send the order on Telegram or WhatsApp with your order code, pay the exact total on BEP20, then send the transaction hash in the same chat. Once the transfer shows in Binance, the code or the recharge is sent to you in that chat.</p>
     </details>
     <details>
       <summary>Which country should I pick?</summary>
@@ -1147,7 +1147,7 @@ const CONFIG = {
     </details>
     <details>
       <summary>Where do I find the transaction hash?</summary>
-      <p>In the Binance app: Wallet, then Transaction history, then the transfer you sent. Copy the TXID and paste it in our Telegram chat.</p>
+      <p>In the Binance app: Wallet, then Transaction history, then the transfer you sent. Copy the TXID and paste it in our chat on Telegram or WhatsApp.</p>
     </details>
     <details>
       <summary>What if I send on the wrong network?</summary>
@@ -1155,7 +1155,7 @@ const CONFIG = {
     </details>
     <details>
       <summary>What if a code doesn't work?</summary>
-      <p>Message me on Telegram with the order details and I'll look into it.</p>
+      <p>Message me on Telegram or WhatsApp with the order details and I'll look into it.</p>
     </details>
   </section>
 
@@ -3205,7 +3205,7 @@ const CONFIG = {
 
   <footer id="closing">Charged in USD. Catalog last updated 13 December 2026.</footer>
 
-  <p class="verstamp">version 32 · 14 Dec 2026</p>
+  <p class="verstamp">version 34 · 14 Dec 2026</p>
 
 </main>
 
@@ -3656,7 +3656,7 @@ const CONFIG = {
     $("dtBalance").textContent = isTopup ? "Amount" : "Balance";
     $("operatorRow").classList.toggle("hidden", !isTopup);
     if (isTopup) $("sOperator").textContent = country.name;
-    $("amountLine").innerHTML = "Send <bdi>" + usd(totalPrice) + "</bdi> in USDT or USDC on BEP20, then send this order:";
+    $("amountLine").innerHTML = "Send <bdi>" + usd(totalPrice) + "</bdi> in USDC on BEP20, then send this order:";
     $("purposeRow").classList.toggle("hidden", !isTopup);
     $("phoneField").classList.toggle("hidden", !isTopup);
     $("phoneHint").classList.toggle("hidden", !isTopup);
@@ -3683,15 +3683,15 @@ const CONFIG = {
     var payKey = (Math.round(totalPrice * 100) / 100).toFixed(2);
     var payLink = (CONFIG.payLinks || {})[payKey] || "";
     lines.push("Quantity: " + state.qty,
-               "Total: " + usd(totalPrice) + " (" + amount(totalPrice) + " USDT)",
-               "Payment: Binance",
+               "Total: " + usd(totalPrice) + " (" + amount(totalPrice) + " USDC)",
+               "Payment: Binance USDC (BEP20)",
                "Contact: " + (contact || "-"));
     lines.unshift("Order code: " + (state.orderCode || "-"));
     if (payLink) lines.push("Pay: " + payLink);
     var text = lines.join("\n");
 
     $("orderCode").textContent = state.orderCode || "-";
-    $("payTotal").textContent = usd(totalPrice) + " (" + amount(totalPrice) + " USDT)";
+    $("payTotal").textContent = usd(totalPrice) + " (" + amount(totalPrice) + " USDC)";
     if (payLink) {
       $("payNow").href = payLink;
       $("payNow").textContent = "Pay " + usd(totalPrice) + " on Binance";
@@ -3712,7 +3712,7 @@ const CONFIG = {
         ? ("Operator: " + country.name + " | Type: " + purposeById(state.purpose).label + " | Phone: " + ((($("phone").value || "").trim()) || "—"))
         : ("Contact: " + ((($("contact").value || "").trim()) || "—")),
       price: "$" + (Math.round(totalPrice * 100) / 100).toFixed(2),
-      payment: "Binance USDT/USDC (BEP20)"
+      payment: "Binance USDC (BEP20)"
     });
     $("payNow").dataset.relay = relayPayload;
     var handle = (CONFIG.telegramHandle || "").trim().replace(/^@/, "");
