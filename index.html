@@ -39,7 +39,7 @@ const CONFIG = {
   currency: { symbol: '$' },
 
   /* What a top-up can be for. Each purpose carries its own amounts below. */
-  purposes: [{ id: 'calls', label: 'Calls', sub: 'airtime / voice credit' }, { id: 'internet', label: 'Internet *3', sub: 'mobile data' }, { id: 'unlimited', label: 'Unlimited *6', sub: 'social media' }],
+  purposes: [{ id: 'calls', label: 'Calls', sub: 'airtime / voice credit' }, { id: 'internet', label: 'Internet', sub: 'mobile data' }, { id: 'unlimited', label: 'Unlimited', sub: 'social media' }],
 
   /* Your Telegram username, without the @. Leave '' to hide the line. */
   telegramHandle: 'topupgopagesdev',
@@ -348,11 +348,11 @@ const CONFIG = {
       flag: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAIwAAABdCAMAAABAfH6GAAABy1BMVEXBJy3CJy2sLS7EJi1wQDC8KC04UTHDJi2iMS4SXTJzPy8AYjO9KC0+TzEAYzOkMC4VXDJ3Pi8OXjO+KC1CTjEAZDNHTDGnLy4XWzIBYjOCOi96PS8ZWjKrLi6/KC1FTTFGTTHDJy2pLi57PC9+PC/AJy1ITDGqLi4bWjK8KS12Pi9BTjFDTjEzUjEDYTO7KS2vLS5XRzAHYDODOi8gWDIMXjNKTDFeRTBcRjBdRjBOSjEIXzNATzFdRTBKSzECYTMyUzGXNC7FJi3GJS2HOS8EYTMTXDKjMC64Ki1qQjARXTJvQDC6KS1PSjE7UDEQXTKRNi8rVTJGTDGvLC5xQDCQNi+tLS5RSTAGYDMjVzKJOC+gMS6IOS8kVzJ5PS9hRDBJTDGdMi45UTG1Ky1gRTANXjNoQjBQSTG/Jy2zKy0nVjIdWTIFYDOONy+SNS5yPy+5Ki25KS1aRjCVNC4wUzI/TzG0Ky0oVjJmQzCxLC1USDCRNi4IYDOYNC5YRzAvVDKYMy40UjG2Ki1iRDB0Py8WWzJlQzC3Ki2UNS4KXzNLSzGMNy+NNy+BOy9MSzEFYTMuVDIPXTN1Pi+ZMy41UjFbRjCyKy0xUzGEOi+oYzAMAAADVklEQVRo3u2Y+1cSQRTHdxxl0tGrAqORSK6KSqYmQpZWCLooPiMflZZaPhJ7UVaoZWWKiqX5KOvPbVfxeeyXTu7ww3x+2cvOnjPfc78zc+8gSQKBQCAQCAQCgUDw/0CIt4IjWpKSEkcNTk7GvDUckGIwpPDWsA85l5p6jvBWEQenUZqWKD6lZwBkpPNWsQfJzALIykwMn3A2NRppdmL4ZDKznBxmNvHWoUFyz1suXLCcz00En3AetebnW2leIvhku8gKbLYCdtHGW4kkyYVWWoRxEbUWyry1SLhYWy7awinm75O9ZHcjqVuqxK773Cab/ShSaRnNlu12OZuWlUrHhmyms1bnuGQuNx/hckVlZcXlw+ch5eZLVWedmivVTgYAbB+gcCLQYvUDZ/WVs9YiIVuNC6j7au01jet19ZYbN7Xo5g1Lfd313Ze1t9wUXDU2Pbo/kmn20AavDxNCGpsUf7NPDYiv2a80NaoB9nkbqMesV+EkLYFW5m9r16brYJ3xJi+lk3Vog+1tftYVaNGtOCB0OwiVd3IJ6nZBT/x4wT3g6kYkN6cSgr26Xhdw3917cL+J9CutA/EckIFWpZ88eAj37vbpfPzJ6YNWcA8NM8PB/q0ysOEhN1gH03WvC4g8ekypQtsOsoDb1J/U8IjwuEORkdEx6hk3xfMgm8Y9dGx0hFNbg+wFAM4neysE9z1xAhRM8LpaotAkffpsd+8g1BuEZ0/pZIiXGPzcaXzxUjtVwq8CXcz/8oXR+ZxXHyG/Zg3tZOoNeN6+9cCbKdLewF5z6rDQuwhME4nMzCoAyuyMGk5D5B0fn/D7D+45VUHooyamOqSGc+4P7/n4RGrZpxYkf56nls5OC634LKOWT6yWy9ZGX4Kw4HMsRplxaXl52siiiw7fAgS/8PAJr8Ri3qRVBSJftb/RvkVAWU3yxmIrPHwiahbWVAXrpXuHXv76d4isqdni4BNa3oDoJkS3HPtV27EVhc0obCzr7xPxqr0lnd8+LIuIbP9QX7m9+qeGLAHEfu4cm5iErsUAlnQXg8K/mKvmZFlEE79d7FdYb5/Idlf5aT232q13beudGpIXCJ86JwkH8vQWY9+x/8UMpA7pLEZC/zQkEAgEAoFAIBAIBALBWfAHdWiRxBgePaAAAAAASUVORK5CYII=",
       countries: [
         { id: 'maroc-telecom', name: 'Maroc Telecom', currency: { code: 'MAD', symbol: 'MAD', after: true }, balances: [20, 30, 50, 100, 200, 300],
-          purposes: { calls: { amounts: [20, 30, 50, 100, 200, 300] }, internet: { amounts: [5, 10, 20, 25, 30, 50, 100, 200, 300, 500, 1000], offers: { 5: { title: '500 Mo', duration: '1 day', howto: 'Dial *3 on the phone' }, 10: { title: '1 Go', duration: '3 days', howto: 'Dial *3 on the phone' }, 20: { title: '2 Go', duration: '7 days', howto: 'Dial *3 on the phone' }, 25: { title: '2.5 Go', duration: '7 days', howto: 'Dial *3 on the phone' }, 30: { title: '6 Go', duration: '14 days', promo: '3 Go normally', howto: 'Dial *3 on the phone' }, 50: { title: '10 Go', duration: '1 month', promo: '5 Go normally', howto: 'Dial *3 on the phone' }, 100: { title: '20 Go', duration: '1 month', promo: '10 Go normally', howto: 'Dial *3 on the phone' }, 200: { title: '40 Go', duration: '1 month', promo: '20 Go normally', howto: 'Dial *3 on the phone' }, 300: { title: '60 Go', duration: '2 months', promo: '30 Go normally', howto: 'Dial *3 on the phone' }, 500: { title: '100 Go', duration: '3 months', promo: '50 Go normally', howto: 'Dial *3 on the phone' }, 1000: { title: '200 Go', duration: '3 months', promo: '100 Go normally', howto: 'Dial *3 on the phone' } }, }, unlimited: { amounts: [50], offers: { 50: { title: 'Unlimited social media', duration: '30 days', howto: 'Dial *6 on the phone' } } } } },
+          purposeLabels: { internet: 'Internet *3', unlimited: 'Unlimited *6' }, purposes: { calls: { amounts: [20, 30, 50, 100, 200, 300] }, internet: { amounts: [5, 10, 20, 25, 30, 50, 100, 200, 300, 500, 1000], offers: { 5: { title: '500 Mo', duration: '1 day', howto: 'Dial *3 on the phone' }, 10: { title: '1 Go', duration: '3 days', howto: 'Dial *3 on the phone' }, 20: { title: '2 Go', duration: '7 days', howto: 'Dial *3 on the phone' }, 25: { title: '2.5 Go', duration: '7 days', howto: 'Dial *3 on the phone' }, 30: { title: '6 Go', duration: '14 days', promo: '3 Go normally', howto: 'Dial *3 on the phone' }, 50: { title: '10 Go', duration: '1 month', promo: '5 Go normally', howto: 'Dial *3 on the phone' }, 100: { title: '20 Go', duration: '1 month', promo: '10 Go normally', howto: 'Dial *3 on the phone' }, 200: { title: '40 Go', duration: '1 month', promo: '20 Go normally', howto: 'Dial *3 on the phone' }, 300: { title: '60 Go', duration: '2 months', promo: '30 Go normally', howto: 'Dial *3 on the phone' }, 500: { title: '100 Go', duration: '3 months', promo: '50 Go normally', howto: 'Dial *3 on the phone' }, 1000: { title: '200 Go', duration: '3 months', promo: '100 Go normally', howto: 'Dial *3 on the phone' } }, }, unlimited: { amounts: [50], offers: { 50: { title: 'Unlimited social media', duration: '30 days', howto: 'Dial *6 on the phone' } } } } },
         { id: 'orange', name: 'Orange', currency: { code: 'MAD', symbol: 'MAD', after: true }, balances: [40, 50, 70, 100, 130, 190, 250, 310],
-          purposes: { calls: { amounts: [40, 50, 70, 100, 130, 190, 250, 310] }, internet: { amounts: [5, 10, 20, 30, 50, 100, 200, 300, 500, 1000], offers: { 5: { title: '500 Mo', duration: '1 day', howto: 'Dial *3 on the phone' }, 10: { title: '1 Go', duration: '3 days', howto: 'Dial *3 on the phone' }, 20: { title: '2 Go', duration: '7 days', howto: 'Dial *3 on the phone' }, 30: { title: '6 Go', duration: '14 days', promo: '3 Go normally', howto: 'Dial *3 on the phone' }, 50: { title: '11 Go', duration: '30 days', promo: '5 Go normally', howto: 'Dial *3 on the phone' }, 100: { title: '24 Go', duration: '30 days', promo: '10 Go normally', howto: 'Dial *3 on the phone' }, 200: { title: '48 Go', duration: '30 days', promo: '20 Go normally', howto: 'Dial *3 on the phone' }, 300: { title: '72 Go', duration: '30 days', promo: '30 Go normally', howto: 'Dial *3 on the phone' }, 500: { title: '120 Go', duration: '30 days', promo: '50 Go normally', howto: 'Dial *3 on the phone' }, 1000: { title: '200 Go', duration: '30 days', promo: '100 Go normally', howto: 'Dial *3 on the phone' } }, }, unlimited: { amounts: [50], offers: { 50: { title: 'Unlimited social media', duration: '30 days', howto: 'Dial *6 on the phone' } } } } },
+          purposeLabels: { internet: 'Internet *3', unlimited: 'Unlimited *6' }, purposes: { calls: { amounts: [40, 50, 70, 100, 130, 190, 250, 310] }, internet: { amounts: [5, 10, 20, 30, 50, 100, 200, 300, 500, 1000], offers: { 5: { title: '500 Mo', duration: '1 day', howto: 'Dial *3 on the phone' }, 10: { title: '1 Go', duration: '3 days', howto: 'Dial *3 on the phone' }, 20: { title: '2 Go', duration: '7 days', howto: 'Dial *3 on the phone' }, 30: { title: '6 Go', duration: '14 days', promo: '3 Go normally', howto: 'Dial *3 on the phone' }, 50: { title: '11 Go', duration: '30 days', promo: '5 Go normally', howto: 'Dial *3 on the phone' }, 100: { title: '24 Go', duration: '30 days', promo: '10 Go normally', howto: 'Dial *3 on the phone' }, 200: { title: '48 Go', duration: '30 days', promo: '20 Go normally', howto: 'Dial *3 on the phone' }, 300: { title: '72 Go', duration: '30 days', promo: '30 Go normally', howto: 'Dial *3 on the phone' }, 500: { title: '120 Go', duration: '30 days', promo: '50 Go normally', howto: 'Dial *3 on the phone' }, 1000: { title: '200 Go', duration: '30 days', promo: '100 Go normally', howto: 'Dial *3 on the phone' } }, }, unlimited: { amounts: [50], offers: { 50: { title: 'Unlimited social media', duration: '30 days', howto: 'Dial *6 on the phone' } } } } },
         { id: 'inwi', name: 'inwi', rate: 0.103, currency: { code: 'MAD', symbol: 'MAD', after: true }, balances: [15, 20, 25, 30, 50, 100, 150, 200],
-          purposes: { calls: { amounts: [15, 20, 25, 30, 50, 100, 150, 200] }, internet: { amounts: [5, 10, 20, 25, 30, 50, 100], offers: { 5: { title: '500 Mo', duration: '1 day', howto: 'Dial *3 on the phone' }, 10: { title: '1 Go', duration: '7 days', howto: 'Dial *3 on the phone' }, 20: { title: '2 Go', duration: '7 days', howto: 'Dial *3 on the phone' }, 25: { title: '2.5 Go', duration: '7 days', howto: 'Dial *3 on the phone' }, 30: { title: '6 Go', duration: '14 days', promo: '3 Go normally', howto: 'Dial *3 on the phone' }, 50: { title: '11 Go', duration: '30 days', promo: '5 Go normally', howto: 'Dial *3 on the phone' }, 100: { title: '24 Go', duration: '30 days', promo: '10 Go normally', howto: 'Dial *3 on the phone' } }, }, unlimited: { amounts: [50], offers: { 50: { title: 'Unlimited social media', duration: '30 days', howto: 'Dial *6 on the phone' } } } } },
+          purposeLabels: { internet: 'Internet *3', unlimited: 'Unlimited *6' }, purposes: { calls: { amounts: [15, 20, 25, 30, 50, 100, 150, 200] }, internet: { amounts: [5, 10, 20, 25, 30, 50, 100], offers: { 5: { title: '500 Mo', duration: '1 day', howto: 'Dial *3 on the phone' }, 10: { title: '1 Go', duration: '7 days', howto: 'Dial *3 on the phone' }, 20: { title: '2 Go', duration: '7 days', howto: 'Dial *3 on the phone' }, 25: { title: '2.5 Go', duration: '7 days', howto: 'Dial *3 on the phone' }, 30: { title: '6 Go', duration: '14 days', promo: '3 Go normally', howto: 'Dial *3 on the phone' }, 50: { title: '11 Go', duration: '30 days', promo: '5 Go normally', howto: 'Dial *3 on the phone' }, 100: { title: '24 Go', duration: '30 days', promo: '10 Go normally', howto: 'Dial *3 on the phone' } }, }, unlimited: { amounts: [50], offers: { 50: { title: 'Unlimited social media', duration: '30 days', howto: 'Dial *6 on the phone' } } } } },
       ], rate: 0.109 },
     { id: 'topup-united-states', name: 'United States top-up', kind: 'topup', country: 'United States', badge: 'US', category: 'mobile',
       flag: "data:image/png;base64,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",
@@ -2078,7 +2078,7 @@ const CONFIG = {
               <span class="chip static"><span class="face">$52.00</span><span class="price">$65.00</span></span>
               <span class="chip static"><span class="face">$65.00</span><span class="price">$81.00</span></span>
             </div>
-            <p class="hint">Calls: the amounts above. Internet *3: the same amounts.</p>
+            <p class="hint">Calls: the amounts above. Internet: the same amounts.</p>
           </div>
           <div class="country-block">
             <p class="country-name">AT&T</p>
@@ -2092,7 +2092,7 @@ const CONFIG = {
               <span class="chip static"><span class="face">$50.00</span><span class="price">$62.50</span></span>
               <span class="chip static"><span class="face">$60.00</span><span class="price">$74.75</span></span>
             </div>
-            <p class="hint">Calls: the amounts above. Internet *3: the same amounts.</p>
+            <p class="hint">Calls: the amounts above. Internet: the same amounts.</p>
           </div>
           <div class="country-block">
             <p class="country-name">Verizon</p>
@@ -2105,7 +2105,7 @@ const CONFIG = {
               <span class="chip static"><span class="face">$53.00</span><span class="price">$66.25</span></span>
               <span class="chip static"><span class="face">$66.00</span><span class="price">$82.25</span></span>
             </div>
-            <p class="hint">Calls: the amounts above. Internet *3: the same amounts.</p>
+            <p class="hint">Calls: the amounts above. Internet: the same amounts.</p>
           </div>
         </div>
         <div class="brand" id="topup-mexico">
@@ -2124,7 +2124,7 @@ const CONFIG = {
               <span class="chip static"><span class="face">500 MXN</span><span class="price">$31.75</span></span>
               <span class="chip static"><span class="face">966 MXN</span><span class="price">$60.00</span></span>
             </div>
-            <p class="hint">Calls: the amounts above. Internet *3: the same amounts.</p>
+            <p class="hint">Calls: the amounts above. Internet: the same amounts.</p>
           </div>
           <div class="country-block">
             <p class="country-name">AT&T</p>
@@ -2138,7 +2138,7 @@ const CONFIG = {
               <span class="chip static"><span class="face">500 MXN</span><span class="price">$31.75</span></span>
               <span class="chip static"><span class="face">966 MXN</span><span class="price">$60.00</span></span>
             </div>
-            <p class="hint">Calls: the amounts above. Internet *3: the same amounts.</p>
+            <p class="hint">Calls: the amounts above. Internet: the same amounts.</p>
           </div>
           <div class="country-block">
             <p class="country-name">Movistar</p>
@@ -2152,7 +2152,7 @@ const CONFIG = {
               <span class="chip static"><span class="face">500 MXN</span><span class="price">$31.75</span></span>
               <span class="chip static"><span class="face">966 MXN</span><span class="price">$60.00</span></span>
             </div>
-            <p class="hint">Calls: the amounts above. Internet *3: the same amounts.</p>
+            <p class="hint">Calls: the amounts above. Internet: the same amounts.</p>
           </div>
         </div>
         <div class="brand" id="topup-nigeria">
@@ -2171,7 +2171,7 @@ const CONFIG = {
               <span class="chip static"><span class="face">15000 NGN</span><span class="price">$15.25</span></span>
               <span class="chip static"><span class="face">20000 NGN</span><span class="price">$19.75</span></span>
             </div>
-            <p class="hint">Calls: the amounts above. Internet *3: the same amounts.</p>
+            <p class="hint">Calls: the amounts above. Internet: the same amounts.</p>
           </div>
           <div class="country-block">
             <p class="country-name">Airtel</p>
@@ -2185,7 +2185,7 @@ const CONFIG = {
               <span class="chip static"><span class="face">15000 NGN</span><span class="price">$15.25</span></span>
               <span class="chip static"><span class="face">20000 NGN</span><span class="price">$19.75</span></span>
             </div>
-            <p class="hint">Calls: the amounts above. Internet *3: the same amounts.</p>
+            <p class="hint">Calls: the amounts above. Internet: the same amounts.</p>
           </div>
           <div class="country-block">
             <p class="country-name">Glo</p>
@@ -2199,7 +2199,7 @@ const CONFIG = {
               <span class="chip static"><span class="face">15000 NGN</span><span class="price">$15.25</span></span>
               <span class="chip static"><span class="face">20000 NGN</span><span class="price">$19.75</span></span>
             </div>
-            <p class="hint">Calls: the amounts above. Internet *3: the same amounts.</p>
+            <p class="hint">Calls: the amounts above. Internet: the same amounts.</p>
           </div>
           <div class="country-block">
             <p class="country-name">9mobile</p>
@@ -2213,7 +2213,7 @@ const CONFIG = {
               <span class="chip static"><span class="face">15000 NGN</span><span class="price">$15.25</span></span>
               <span class="chip static"><span class="face">20000 NGN</span><span class="price">$19.75</span></span>
             </div>
-            <p class="hint">Calls: the amounts above. Internet *3: the same amounts.</p>
+            <p class="hint">Calls: the amounts above. Internet: the same amounts.</p>
           </div>
         </div>
         <div class="brand" id="topup-india">
@@ -2228,7 +2228,7 @@ const CONFIG = {
               <span class="chip static"><span class="face">1000 INR</span><span class="price">$15.00</span></span>
               <span class="chip static"><span class="face">5000 INR</span><span class="price">$70.00</span></span>
             </div>
-            <p class="hint">Calls: the amounts above. Internet *3: the same amounts.</p>
+            <p class="hint">Calls: the amounts above. Internet: the same amounts.</p>
           </div>
           <div class="country-block">
             <p class="country-name">Jio</p>
@@ -2238,7 +2238,7 @@ const CONFIG = {
               <span class="chip static"><span class="face">1000 INR</span><span class="price">$15.00</span></span>
               <span class="chip static"><span class="face">5000 INR</span><span class="price">$70.00</span></span>
             </div>
-            <p class="hint">Calls: the amounts above. Internet *3: the same amounts.</p>
+            <p class="hint">Calls: the amounts above. Internet: the same amounts.</p>
           </div>
           <div class="country-block">
             <p class="country-name">Vi</p>
@@ -2248,7 +2248,7 @@ const CONFIG = {
               <span class="chip static"><span class="face">1000 INR</span><span class="price">$15.00</span></span>
               <span class="chip static"><span class="face">5000 INR</span><span class="price">$70.00</span></span>
             </div>
-            <p class="hint">Calls: the amounts above. Internet *3: the same amounts.</p>
+            <p class="hint">Calls: the amounts above. Internet: the same amounts.</p>
           </div>
         </div>
         <div class="brand" id="topup-philippines">
@@ -2268,7 +2268,7 @@ const CONFIG = {
               <span class="chip static"><span class="face">700 PHP</span><span class="price">$15.00</span></span>
               <span class="chip static"><span class="face">900 PHP</span><span class="price">$18.75</span></span>
             </div>
-            <p class="hint">Calls: the amounts above. Internet *3: the same amounts.</p>
+            <p class="hint">Calls: the amounts above. Internet: the same amounts.</p>
           </div>
           <div class="country-block">
             <p class="country-name">Smart</p>
@@ -2283,7 +2283,7 @@ const CONFIG = {
               <span class="chip static"><span class="face">700 PHP</span><span class="price">$15.00</span></span>
               <span class="chip static"><span class="face">900 PHP</span><span class="price">$18.75</span></span>
             </div>
-            <p class="hint">Calls: the amounts above. Internet *3: the same amounts.</p>
+            <p class="hint">Calls: the amounts above. Internet: the same amounts.</p>
           </div>
           <div class="country-block">
             <p class="country-name">DITO</p>
@@ -2298,7 +2298,7 @@ const CONFIG = {
               <span class="chip static"><span class="face">700 PHP</span><span class="price">$15.00</span></span>
               <span class="chip static"><span class="face">900 PHP</span><span class="price">$18.75</span></span>
             </div>
-            <p class="hint">Calls: the amounts above. Internet *3: the same amounts.</p>
+            <p class="hint">Calls: the amounts above. Internet: the same amounts.</p>
           </div>
         </div>
         <div class="brand" id="topup-colombia">
@@ -2316,7 +2316,7 @@ const CONFIG = {
               <span class="chip static"><span class="face">49000 COP</span><span class="price">$19.25</span></span>
               <span class="chip static"><span class="face">61000 COP</span><span class="price">$23.75</span></span>
             </div>
-            <p class="hint">Calls: the amounts above. Internet *3: the same amounts.</p>
+            <p class="hint">Calls: the amounts above. Internet: the same amounts.</p>
           </div>
           <div class="country-block">
             <p class="country-name">Movistar</p>
@@ -2329,7 +2329,7 @@ const CONFIG = {
               <span class="chip static"><span class="face">49000 COP</span><span class="price">$19.25</span></span>
               <span class="chip static"><span class="face">61000 COP</span><span class="price">$23.75</span></span>
             </div>
-            <p class="hint">Calls: the amounts above. Internet *3: the same amounts.</p>
+            <p class="hint">Calls: the amounts above. Internet: the same amounts.</p>
           </div>
           <div class="country-block">
             <p class="country-name">Tigo</p>
@@ -2342,7 +2342,7 @@ const CONFIG = {
               <span class="chip static"><span class="face">49000 COP</span><span class="price">$19.25</span></span>
               <span class="chip static"><span class="face">61000 COP</span><span class="price">$23.75</span></span>
             </div>
-            <p class="hint">Calls: the amounts above. Internet *3: the same amounts.</p>
+            <p class="hint">Calls: the amounts above. Internet: the same amounts.</p>
           </div>
         </div>
         <div class="brand" id="topup-venezuela">
@@ -2361,7 +2361,7 @@ const CONFIG = {
               <span class="chip static"><span class="face">18400 VES</span><span class="price">$24.75</span></span>
               <span class="chip static"><span class="face">22400 VES</span><span class="price">$29.75</span></span>
             </div>
-            <p class="hint">Calls: the amounts above. Internet *3: the same amounts.</p>
+            <p class="hint">Calls: the amounts above. Internet: the same amounts.</p>
           </div>
           <div class="country-block">
             <p class="country-name">Digitel</p>
@@ -2375,7 +2375,7 @@ const CONFIG = {
               <span class="chip static"><span class="face">18400 VES</span><span class="price">$24.75</span></span>
               <span class="chip static"><span class="face">22400 VES</span><span class="price">$29.75</span></span>
             </div>
-            <p class="hint">Calls: the amounts above. Internet *3: the same amounts.</p>
+            <p class="hint">Calls: the amounts above. Internet: the same amounts.</p>
           </div>
           <div class="country-block">
             <p class="country-name">Movilnet</p>
@@ -2389,7 +2389,7 @@ const CONFIG = {
               <span class="chip static"><span class="face">18400 VES</span><span class="price">$24.75</span></span>
               <span class="chip static"><span class="face">22400 VES</span><span class="price">$29.75</span></span>
             </div>
-            <p class="hint">Calls: the amounts above. Internet *3: the same amounts.</p>
+            <p class="hint">Calls: the amounts above. Internet: the same amounts.</p>
           </div>
         </div>
         <div class="brand" id="topup-dominican-republic">
@@ -2407,7 +2407,7 @@ const CONFIG = {
               <span class="chip static"><span class="face">2770 DOP</span><span class="price">$55.75</span></span>
               <span class="chip static"><span class="face">3470 DOP</span><span class="price">$69.75</span></span>
             </div>
-            <p class="hint">Calls: the amounts above. Internet *3: the same amounts.</p>
+            <p class="hint">Calls: the amounts above. Internet: the same amounts.</p>
           </div>
           <div class="country-block">
             <p class="country-name">Altice</p>
@@ -2420,7 +2420,7 @@ const CONFIG = {
               <span class="chip static"><span class="face">2770 DOP</span><span class="price">$55.75</span></span>
               <span class="chip static"><span class="face">3470 DOP</span><span class="price">$69.75</span></span>
             </div>
-            <p class="hint">Calls: the amounts above. Internet *3: the same amounts.</p>
+            <p class="hint">Calls: the amounts above. Internet: the same amounts.</p>
           </div>
           <div class="country-block">
             <p class="country-name">Viva</p>
@@ -2433,7 +2433,7 @@ const CONFIG = {
               <span class="chip static"><span class="face">2770 DOP</span><span class="price">$55.75</span></span>
               <span class="chip static"><span class="face">3470 DOP</span><span class="price">$69.75</span></span>
             </div>
-            <p class="hint">Calls: the amounts above. Internet *3: the same amounts.</p>
+            <p class="hint">Calls: the amounts above. Internet: the same amounts.</p>
           </div>
         </div>
         <div class="brand" id="topup-egypt">
@@ -2450,7 +2450,7 @@ const CONFIG = {
               <span class="chip static"><span class="face">160 EGP</span><span class="price">$5.25</span></span>
               <span class="chip static"><span class="face">200 EGP</span><span class="price">$6.25</span></span>
             </div>
-            <p class="hint">Calls: the amounts above. Internet *3: the same amounts.</p>
+            <p class="hint">Calls: the amounts above. Internet: the same amounts.</p>
           </div>
           <div class="country-block">
             <p class="country-name">Orange</p>
@@ -2462,7 +2462,7 @@ const CONFIG = {
               <span class="chip static"><span class="face">160 EGP</span><span class="price">$5.25</span></span>
               <span class="chip static"><span class="face">200 EGP</span><span class="price">$6.25</span></span>
             </div>
-            <p class="hint">Calls: the amounts above. Internet *3: the same amounts.</p>
+            <p class="hint">Calls: the amounts above. Internet: the same amounts.</p>
           </div>
           <div class="country-block">
             <p class="country-name">Etisalat</p>
@@ -2474,7 +2474,7 @@ const CONFIG = {
               <span class="chip static"><span class="face">160 EGP</span><span class="price">$5.25</span></span>
               <span class="chip static"><span class="face">200 EGP</span><span class="price">$6.25</span></span>
             </div>
-            <p class="hint">Calls: the amounts above. Internet *3: the same amounts.</p>
+            <p class="hint">Calls: the amounts above. Internet: the same amounts.</p>
           </div>
           <div class="country-block">
             <p class="country-name">WE</p>
@@ -2486,7 +2486,7 @@ const CONFIG = {
               <span class="chip static"><span class="face">160 EGP</span><span class="price">$5.25</span></span>
               <span class="chip static"><span class="face">200 EGP</span><span class="price">$6.25</span></span>
             </div>
-            <p class="hint">Calls: the amounts above. Internet *3: the same amounts.</p>
+            <p class="hint">Calls: the amounts above. Internet: the same amounts.</p>
           </div>
         </div>
         <div class="brand" id="topup-pakistan">
@@ -2505,7 +2505,7 @@ const CONFIG = {
               <span class="chip static"><span class="face">3816 PKR</span><span class="price">$19.25</span></span>
               <span class="chip static"><span class="face">5000 PKR</span><span class="price">$25.00</span></span>
             </div>
-            <p class="hint">Calls: the amounts above. Internet *3: the same amounts.</p>
+            <p class="hint">Calls: the amounts above. Internet: the same amounts.</p>
           </div>
           <div class="country-block">
             <p class="country-name">Zong</p>
@@ -2519,7 +2519,7 @@ const CONFIG = {
               <span class="chip static"><span class="face">3816 PKR</span><span class="price">$19.25</span></span>
               <span class="chip static"><span class="face">5000 PKR</span><span class="price">$25.00</span></span>
             </div>
-            <p class="hint">Calls: the amounts above. Internet *3: the same amounts.</p>
+            <p class="hint">Calls: the amounts above. Internet: the same amounts.</p>
           </div>
           <div class="country-block">
             <p class="country-name">Ufone</p>
@@ -2533,7 +2533,7 @@ const CONFIG = {
               <span class="chip static"><span class="face">3816 PKR</span><span class="price">$19.25</span></span>
               <span class="chip static"><span class="face">5000 PKR</span><span class="price">$25.00</span></span>
             </div>
-            <p class="hint">Calls: the amounts above. Internet *3: the same amounts.</p>
+            <p class="hint">Calls: the amounts above. Internet: the same amounts.</p>
           </div>
           <div class="country-block">
             <p class="country-name">Telenor</p>
@@ -2547,7 +2547,7 @@ const CONFIG = {
               <span class="chip static"><span class="face">3816 PKR</span><span class="price">$19.25</span></span>
               <span class="chip static"><span class="face">5000 PKR</span><span class="price">$25.00</span></span>
             </div>
-            <p class="hint">Calls: the amounts above. Internet *3: the same amounts.</p>
+            <p class="hint">Calls: the amounts above. Internet: the same amounts.</p>
           </div>
         </div>
         <div class="brand" id="topup-bangladesh">
@@ -2566,7 +2566,7 @@ const CONFIG = {
               <span class="chip static"><span class="face">800 BDT</span><span class="price">$10.00</span></span>
               <span class="chip static"><span class="face">945 BDT</span><span class="price">$11.50</span></span>
             </div>
-            <p class="hint">Calls: the amounts above. Internet *3: the same amounts.</p>
+            <p class="hint">Calls: the amounts above. Internet: the same amounts.</p>
           </div>
           <div class="country-block">
             <p class="country-name">Robi</p>
@@ -2580,7 +2580,7 @@ const CONFIG = {
               <span class="chip static"><span class="face">800 BDT</span><span class="price">$10.00</span></span>
               <span class="chip static"><span class="face">945 BDT</span><span class="price">$11.50</span></span>
             </div>
-            <p class="hint">Calls: the amounts above. Internet *3: the same amounts.</p>
+            <p class="hint">Calls: the amounts above. Internet: the same amounts.</p>
           </div>
           <div class="country-block">
             <p class="country-name">Banglalink</p>
@@ -2594,7 +2594,7 @@ const CONFIG = {
               <span class="chip static"><span class="face">800 BDT</span><span class="price">$10.00</span></span>
               <span class="chip static"><span class="face">945 BDT</span><span class="price">$11.50</span></span>
             </div>
-            <p class="hint">Calls: the amounts above. Internet *3: the same amounts.</p>
+            <p class="hint">Calls: the amounts above. Internet: the same amounts.</p>
           </div>
           <div class="country-block">
             <p class="country-name">Teletalk</p>
@@ -2608,7 +2608,7 @@ const CONFIG = {
               <span class="chip static"><span class="face">800 BDT</span><span class="price">$10.00</span></span>
               <span class="chip static"><span class="face">945 BDT</span><span class="price">$11.50</span></span>
             </div>
-            <p class="hint">Calls: the amounts above. Internet *3: the same amounts.</p>
+            <p class="hint">Calls: the amounts above. Internet: the same amounts.</p>
           </div>
         </div>
         <div class="brand" id="topup-kenya">
@@ -2626,7 +2626,7 @@ const CONFIG = {
               <span class="chip static"><span class="face">3700 KES</span><span class="price">$37.50</span></span>
               <span class="chip static"><span class="face">4700 KES</span><span class="price">$47.25</span></span>
             </div>
-            <p class="hint">Calls: the amounts above. Internet *3: the same amounts.</p>
+            <p class="hint">Calls: the amounts above. Internet: the same amounts.</p>
           </div>
           <div class="country-block">
             <p class="country-name">Airtel</p>
@@ -2639,7 +2639,7 @@ const CONFIG = {
               <span class="chip static"><span class="face">3700 KES</span><span class="price">$37.50</span></span>
               <span class="chip static"><span class="face">4700 KES</span><span class="price">$47.25</span></span>
             </div>
-            <p class="hint">Calls: the amounts above. Internet *3: the same amounts.</p>
+            <p class="hint">Calls: the amounts above. Internet: the same amounts.</p>
           </div>
           <div class="country-block">
             <p class="country-name">Telkom</p>
@@ -2652,7 +2652,7 @@ const CONFIG = {
               <span class="chip static"><span class="face">3700 KES</span><span class="price">$37.50</span></span>
               <span class="chip static"><span class="face">4700 KES</span><span class="price">$47.25</span></span>
             </div>
-            <p class="hint">Calls: the amounts above. Internet *3: the same amounts.</p>
+            <p class="hint">Calls: the amounts above. Internet: the same amounts.</p>
           </div>
         </div>
         <div class="brand" id="topup-united-kingdom">
@@ -2671,7 +2671,7 @@ const CONFIG = {
               <span class="chip static"><span class="face">£35.00</span><span class="price">$59.75</span></span>
               <span class="chip static"><span class="face">£40.00</span><span class="price">$68.00</span></span>
             </div>
-            <p class="hint">Calls: the amounts above. Internet *3: the same amounts.</p>
+            <p class="hint">Calls: the amounts above. Internet: the same amounts.</p>
           </div>
           <div class="country-block">
             <p class="country-name">O2</p>
@@ -2685,7 +2685,7 @@ const CONFIG = {
               <span class="chip static"><span class="face">£35.00</span><span class="price">$59.75</span></span>
               <span class="chip static"><span class="face">£40.00</span><span class="price">$68.00</span></span>
             </div>
-            <p class="hint">Calls: the amounts above. Internet *3: the same amounts.</p>
+            <p class="hint">Calls: the amounts above. Internet: the same amounts.</p>
           </div>
           <div class="country-block">
             <p class="country-name">Three</p>
@@ -2699,7 +2699,7 @@ const CONFIG = {
               <span class="chip static"><span class="face">£35.00</span><span class="price">$59.75</span></span>
               <span class="chip static"><span class="face">£40.00</span><span class="price">$68.00</span></span>
             </div>
-            <p class="hint">Calls: the amounts above. Internet *3: the same amounts.</p>
+            <p class="hint">Calls: the amounts above. Internet: the same amounts.</p>
           </div>
           <div class="country-block">
             <p class="country-name">Vodafone</p>
@@ -2713,7 +2713,7 @@ const CONFIG = {
               <span class="chip static"><span class="face">£35.00</span><span class="price">$59.75</span></span>
               <span class="chip static"><span class="face">£40.00</span><span class="price">$68.00</span></span>
             </div>
-            <p class="hint">Calls: the amounts above. Internet *3: the same amounts.</p>
+            <p class="hint">Calls: the amounts above. Internet: the same amounts.</p>
           </div>
         </div>
         <div class="brand" id="topup-canada">
@@ -2727,7 +2727,7 @@ const CONFIG = {
               <span class="chip static"><span class="face">25 CAD</span><span class="price">$24.25</span></span>
               <span class="chip static"><span class="face">50 CAD</span><span class="price">$47.00</span></span>
             </div>
-            <p class="hint">Calls: the amounts above. Internet *3: the same amounts.</p>
+            <p class="hint">Calls: the amounts above. Internet: the same amounts.</p>
           </div>
           <div class="country-block">
             <p class="country-name">Bell</p>
@@ -2736,7 +2736,7 @@ const CONFIG = {
               <span class="chip static"><span class="face">25 CAD</span><span class="price">$24.25</span></span>
               <span class="chip static"><span class="face">50 CAD</span><span class="price">$47.00</span></span>
             </div>
-            <p class="hint">Calls: the amounts above. Internet *3: the same amounts.</p>
+            <p class="hint">Calls: the amounts above. Internet: the same amounts.</p>
           </div>
           <div class="country-block">
             <p class="country-name">Telus</p>
@@ -2745,7 +2745,7 @@ const CONFIG = {
               <span class="chip static"><span class="face">25 CAD</span><span class="price">$24.25</span></span>
               <span class="chip static"><span class="face">50 CAD</span><span class="price">$47.00</span></span>
             </div>
-            <p class="hint">Calls: the amounts above. Internet *3: the same amounts.</p>
+            <p class="hint">Calls: the amounts above. Internet: the same amounts.</p>
           </div>
         </div>
         <div class="brand" id="topup-brazil">
@@ -2764,7 +2764,7 @@ const CONFIG = {
               <span class="chip static"><span class="face">50 BRL</span><span class="price">$12.75</span></span>
               <span class="chip static"><span class="face">100 BRL</span><span class="price">$24.50</span></span>
             </div>
-            <p class="hint">Calls: the amounts above. Internet *3: the same amounts.</p>
+            <p class="hint">Calls: the amounts above. Internet: the same amounts.</p>
           </div>
           <div class="country-block">
             <p class="country-name">Claro</p>
@@ -2778,7 +2778,7 @@ const CONFIG = {
               <span class="chip static"><span class="face">50 BRL</span><span class="price">$12.75</span></span>
               <span class="chip static"><span class="face">100 BRL</span><span class="price">$24.50</span></span>
             </div>
-            <p class="hint">Calls: the amounts above. Internet *3: the same amounts.</p>
+            <p class="hint">Calls: the amounts above. Internet: the same amounts.</p>
           </div>
           <div class="country-block">
             <p class="country-name">TIM</p>
@@ -2792,7 +2792,7 @@ const CONFIG = {
               <span class="chip static"><span class="face">50 BRL</span><span class="price">$12.75</span></span>
               <span class="chip static"><span class="face">100 BRL</span><span class="price">$24.50</span></span>
             </div>
-            <p class="hint">Calls: the amounts above. Internet *3: the same amounts.</p>
+            <p class="hint">Calls: the amounts above. Internet: the same amounts.</p>
           </div>
         </div>
         <div class="brand" id="topup-indonesia">
@@ -2811,7 +2811,7 @@ const CONFIG = {
               <span class="chip static"><span class="face">200000 IDR</span><span class="price">$16.25</span></span>
               <span class="chip static"><span class="face">1000000 IDR</span><span class="price">$75.75</span></span>
             </div>
-            <p class="hint">Calls: the amounts above. Internet *3: the same amounts.</p>
+            <p class="hint">Calls: the amounts above. Internet: the same amounts.</p>
           </div>
           <div class="country-block">
             <p class="country-name">Indosat</p>
@@ -2825,7 +2825,7 @@ const CONFIG = {
               <span class="chip static"><span class="face">200000 IDR</span><span class="price">$16.25</span></span>
               <span class="chip static"><span class="face">1000000 IDR</span><span class="price">$75.75</span></span>
             </div>
-            <p class="hint">Calls: the amounts above. Internet *3: the same amounts.</p>
+            <p class="hint">Calls: the amounts above. Internet: the same amounts.</p>
           </div>
           <div class="country-block">
             <p class="country-name">XL</p>
@@ -2839,7 +2839,7 @@ const CONFIG = {
               <span class="chip static"><span class="face">200000 IDR</span><span class="price">$16.25</span></span>
               <span class="chip static"><span class="face">1000000 IDR</span><span class="price">$75.75</span></span>
             </div>
-            <p class="hint">Calls: the amounts above. Internet *3: the same amounts.</p>
+            <p class="hint">Calls: the amounts above. Internet: the same amounts.</p>
           </div>
         </div>
         <div class="brand" id="topup-turkey">
@@ -2855,7 +2855,7 @@ const CONFIG = {
               <span class="chip static"><span class="face">750 TRY</span><span class="price">$21.00</span></span>
               <span class="chip static"><span class="face">1000 TRY</span><span class="price">$27.50</span></span>
             </div>
-            <p class="hint">Calls: the amounts above. Internet *3: the same amounts.</p>
+            <p class="hint">Calls: the amounts above. Internet: the same amounts.</p>
           </div>
           <div class="country-block">
             <p class="country-name">Vodafone</p>
@@ -2866,7 +2866,7 @@ const CONFIG = {
               <span class="chip static"><span class="face">750 TRY</span><span class="price">$21.00</span></span>
               <span class="chip static"><span class="face">1000 TRY</span><span class="price">$27.50</span></span>
             </div>
-            <p class="hint">Calls: the amounts above. Internet *3: the same amounts.</p>
+            <p class="hint">Calls: the amounts above. Internet: the same amounts.</p>
           </div>
           <div class="country-block">
             <p class="country-name">Türk Telekom</p>
@@ -2877,7 +2877,7 @@ const CONFIG = {
               <span class="chip static"><span class="face">750 TRY</span><span class="price">$21.00</span></span>
               <span class="chip static"><span class="face">1000 TRY</span><span class="price">$27.50</span></span>
             </div>
-            <p class="hint">Calls: the amounts above. Internet *3: the same amounts.</p>
+            <p class="hint">Calls: the amounts above. Internet: the same amounts.</p>
           </div>
         </div>
         <div class="brand" id="topup-united-arab-emirates">
@@ -2896,7 +2896,7 @@ const CONFIG = {
               <span class="chip static"><span class="face">50 AED</span><span class="price">$19.50</span></span>
               <span class="chip static"><span class="face">100 AED</span><span class="price">$37.75</span></span>
             </div>
-            <p class="hint">Calls: the amounts above. Internet *3: the same amounts.</p>
+            <p class="hint">Calls: the amounts above. Internet: the same amounts.</p>
           </div>
           <div class="country-block">
             <p class="country-name">du</p>
@@ -2910,7 +2910,7 @@ const CONFIG = {
               <span class="chip static"><span class="face">50 AED</span><span class="price">$19.50</span></span>
               <span class="chip static"><span class="face">100 AED</span><span class="price">$37.75</span></span>
             </div>
-            <p class="hint">Calls: the amounts above. Internet *3: the same amounts.</p>
+            <p class="hint">Calls: the amounts above. Internet: the same amounts.</p>
           </div>
         </div>
         <div class="brand" id="topup-germany">
@@ -2928,7 +2928,7 @@ const CONFIG = {
               <span class="chip static"><span class="face">€40.00</span><span class="price">$54.50</span></span>
               <span class="chip static"><span class="face">€50.00</span><span class="price">$68.00</span></span>
             </div>
-            <p class="hint">Calls: the amounts above. Internet *3: the same amounts.</p>
+            <p class="hint">Calls: the amounts above. Internet: the same amounts.</p>
           </div>
           <div class="country-block">
             <p class="country-name">Vodafone</p>
@@ -2941,7 +2941,7 @@ const CONFIG = {
               <span class="chip static"><span class="face">€40.00</span><span class="price">$54.50</span></span>
               <span class="chip static"><span class="face">€50.00</span><span class="price">$68.00</span></span>
             </div>
-            <p class="hint">Calls: the amounts above. Internet *3: the same amounts.</p>
+            <p class="hint">Calls: the amounts above. Internet: the same amounts.</p>
           </div>
           <div class="country-block">
             <p class="country-name">E-Plus</p>
@@ -2954,7 +2954,7 @@ const CONFIG = {
               <span class="chip static"><span class="face">€40.00</span><span class="price">$54.50</span></span>
               <span class="chip static"><span class="face">€50.00</span><span class="price">$68.00</span></span>
             </div>
-            <p class="hint">Calls: the amounts above. Internet *3: the same amounts.</p>
+            <p class="hint">Calls: the amounts above. Internet: the same amounts.</p>
           </div>
           <div class="country-block">
             <p class="country-name">simyo</p>
@@ -2967,7 +2967,7 @@ const CONFIG = {
               <span class="chip static"><span class="face">€40.00</span><span class="price">$54.50</span></span>
               <span class="chip static"><span class="face">€50.00</span><span class="price">$68.00</span></span>
             </div>
-            <p class="hint">Calls: the amounts above. Internet *3: the same amounts.</p>
+            <p class="hint">Calls: the amounts above. Internet: the same amounts.</p>
           </div>
         </div>
         <div class="brand" id="topup-france">
@@ -2986,7 +2986,7 @@ const CONFIG = {
               <span class="chip static"><span class="face">€40.00</span><span class="price">$54.50</span></span>
               <span class="chip static"><span class="face">€50.00</span><span class="price">$68.00</span></span>
             </div>
-            <p class="hint">Calls: the amounts above. Internet *3: the same amounts.</p>
+            <p class="hint">Calls: the amounts above. Internet: the same amounts.</p>
           </div>
           <div class="country-block">
             <p class="country-name">Free Mobile</p>
@@ -3000,7 +3000,7 @@ const CONFIG = {
               <span class="chip static"><span class="face">€40.00</span><span class="price">$54.50</span></span>
               <span class="chip static"><span class="face">€50.00</span><span class="price">$68.00</span></span>
             </div>
-            <p class="hint">Calls: the amounts above. Internet *3: the same amounts.</p>
+            <p class="hint">Calls: the amounts above. Internet: the same amounts.</p>
           </div>
           <div class="country-block">
             <p class="country-name">Orange</p>
@@ -3014,7 +3014,7 @@ const CONFIG = {
               <span class="chip static"><span class="face">€40.00</span><span class="price">$54.50</span></span>
               <span class="chip static"><span class="face">€50.00</span><span class="price">$68.00</span></span>
             </div>
-            <p class="hint">Calls: the amounts above. Internet *3: the same amounts.</p>
+            <p class="hint">Calls: the amounts above. Internet: the same amounts.</p>
           </div>
         </div>
         <div class="brand" id="topup-spain">
@@ -3033,7 +3033,7 @@ const CONFIG = {
               <span class="chip static"><span class="face">€40.00</span><span class="price">$54.50</span></span>
               <span class="chip static"><span class="face">€50.00</span><span class="price">$68.00</span></span>
             </div>
-            <p class="hint">Calls: the amounts above. Internet *3: the same amounts.</p>
+            <p class="hint">Calls: the amounts above. Internet: the same amounts.</p>
           </div>
           <div class="country-block">
             <p class="country-name">DIGI</p>
@@ -3047,7 +3047,7 @@ const CONFIG = {
               <span class="chip static"><span class="face">€40.00</span><span class="price">$54.50</span></span>
               <span class="chip static"><span class="face">€50.00</span><span class="price">$68.00</span></span>
             </div>
-            <p class="hint">Calls: the amounts above. Internet *3: the same amounts.</p>
+            <p class="hint">Calls: the amounts above. Internet: the same amounts.</p>
           </div>
           <div class="country-block">
             <p class="country-name">simyo</p>
@@ -3061,7 +3061,7 @@ const CONFIG = {
               <span class="chip static"><span class="face">€40.00</span><span class="price">$54.50</span></span>
               <span class="chip static"><span class="face">€50.00</span><span class="price">$68.00</span></span>
             </div>
-            <p class="hint">Calls: the amounts above. Internet *3: the same amounts.</p>
+            <p class="hint">Calls: the amounts above. Internet: the same amounts.</p>
           </div>
         </div>
         <div class="brand" id="topup-italy">
@@ -3080,7 +3080,7 @@ const CONFIG = {
               <span class="chip static"><span class="face">€40.00</span><span class="price">$54.50</span></span>
               <span class="chip static"><span class="face">€50.00</span><span class="price">$68.00</span></span>
             </div>
-            <p class="hint">Calls: the amounts above. Internet *3: the same amounts.</p>
+            <p class="hint">Calls: the amounts above. Internet: the same amounts.</p>
           </div>
           <div class="country-block">
             <p class="country-name">Ho Mobile</p>
@@ -3094,7 +3094,7 @@ const CONFIG = {
               <span class="chip static"><span class="face">€40.00</span><span class="price">$54.50</span></span>
               <span class="chip static"><span class="face">€50.00</span><span class="price">$68.00</span></span>
             </div>
-            <p class="hint">Calls: the amounts above. Internet *3: the same amounts.</p>
+            <p class="hint">Calls: the amounts above. Internet: the same amounts.</p>
           </div>
           <div class="country-block">
             <p class="country-name">1Mobile</p>
@@ -3108,7 +3108,7 @@ const CONFIG = {
               <span class="chip static"><span class="face">€40.00</span><span class="price">$54.50</span></span>
               <span class="chip static"><span class="face">€50.00</span><span class="price">$68.00</span></span>
             </div>
-            <p class="hint">Calls: the amounts above. Internet *3: the same amounts.</p>
+            <p class="hint">Calls: the amounts above. Internet: the same amounts.</p>
           </div>
           <div class="country-block">
             <p class="country-name">DIGI</p>
@@ -3122,7 +3122,7 @@ const CONFIG = {
               <span class="chip static"><span class="face">€40.00</span><span class="price">$54.50</span></span>
               <span class="chip static"><span class="face">€50.00</span><span class="price">$68.00</span></span>
             </div>
-            <p class="hint">Calls: the amounts above. Internet *3: the same amounts.</p>
+            <p class="hint">Calls: the amounts above. Internet: the same amounts.</p>
           </div>
         </div>
         <div class="brand" id="topup-saudi-arabia">
@@ -3140,7 +3140,7 @@ const CONFIG = {
               <span class="chip static"><span class="face">115 SAR</span><span class="price">$41.75</span></span>
               <span class="chip static"><span class="face">230 SAR</span><span class="price">$82.50</span></span>
             </div>
-            <p class="hint">Calls: the amounts above. Internet *3: the same amounts.</p>
+            <p class="hint">Calls: the amounts above. Internet: the same amounts.</p>
           </div>
           <div class="country-block">
             <p class="country-name">Mobily</p>
@@ -3153,7 +3153,7 @@ const CONFIG = {
               <span class="chip static"><span class="face">115 SAR</span><span class="price">$41.75</span></span>
               <span class="chip static"><span class="face">230 SAR</span><span class="price">$82.50</span></span>
             </div>
-            <p class="hint">Calls: the amounts above. Internet *3: the same amounts.</p>
+            <p class="hint">Calls: the amounts above. Internet: the same amounts.</p>
           </div>
           <div class="country-block">
             <p class="country-name">Zain</p>
@@ -3166,7 +3166,7 @@ const CONFIG = {
               <span class="chip static"><span class="face">115 SAR</span><span class="price">$41.75</span></span>
               <span class="chip static"><span class="face">230 SAR</span><span class="price">$82.50</span></span>
             </div>
-            <p class="hint">Calls: the amounts above. Internet *3: the same amounts.</p>
+            <p class="hint">Calls: the amounts above. Internet: the same amounts.</p>
           </div>
         </div>
     </div>
@@ -3174,7 +3174,7 @@ const CONFIG = {
 
   <footer id="closing">Charged in USD. Catalog last updated 13 December 2026.</footer>
 
-  <p class="verstamp">version 35 · 14 Dec 2026</p>
+  <p class="verstamp">version 36 · 14 Dec 2026</p>
 
 </main>
 
@@ -3285,6 +3285,12 @@ const CONFIG = {
   }
 
   /* every purpose the operator carries, in the order the page lists them */
+  /* a purpose's wording in this operator's country: the *3 and *6 dial codes belong to Morocco */
+  function purposeText(country, purpose) {
+    var own = (country && country.purposeLabels) || {};
+    return { label: own[purpose.id] || purpose.label, sub: purpose.sub };
+  }
+
   function purposesOf(country) {
     return CONFIG.purposes.filter(function (x) { return country.purposes && country.purposes[x.id]; });
   }
@@ -3302,7 +3308,7 @@ const CONFIG = {
   function emptyText(brand, purposeId) {
     if (purposeId === "internet") {
       return "Data bundles for " + (brand.country || "this country") +
-        " are not listed on this page yet. Ask me in the chat and I will send the current Internet *3 offers.";
+        " are not listed on this page yet. Ask me in the chat and I will send the current offers.";
     }
     return "No amounts are listed for this choice yet. Ask me in the chat.";
   }
@@ -3533,8 +3539,9 @@ const CONFIG = {
         var icon = el("span", "purpose-icon " + x.id);
         icon.appendChild(purposeIcon(x.id));
         btn.appendChild(icon);
-        btn.appendChild(el("span", "purpose-name", x.label));
-        btn.appendChild(el("span", "purpose-sub", x.sub));
+        var pt = purposeText(country, x);
+        btn.appendChild(el("span", "purpose-name", pt.label));
+        btn.appendChild(el("span", "purpose-sub", pt.sub));
         btn.addEventListener("click", function () { setPurpose(x.id); });
         purposeBox.appendChild(btn);
       });
@@ -3621,7 +3628,8 @@ const CONFIG = {
     $("phoneHint").classList.toggle("hidden", !isTopup);
     if (isTopup) {
       var picked = purposeById(state.purpose);
-      $("sPurpose").textContent = picked.label + " · " + picked.sub;
+      var pickedText = purposeText(country, picked);
+      $("sPurpose").textContent = pickedText.label + " · " + pickedText.sub;
     }
 
     $("minus").disabled = state.qty <= 1;
@@ -3632,7 +3640,7 @@ const CONFIG = {
       ? ["Mobile top-up order",
          "Country: " + brand.country,
          "Operator: " + country.name,
-         "Purpose: " + purposeById(state.purpose).label + " (" + purposeById(state.purpose).sub + ")",
+         "Purpose: " + purposeText(country, purposeById(state.purpose)).label + " (" + purposeText(country, purposeById(state.purpose)).sub + ")",
          "Amount: " + money(state.balance, country),
          "Phone: " + ($("phone").value.trim() || "-")]
       : ["Gift card order",
@@ -3668,7 +3676,7 @@ const CONFIG = {
       product: isTopup ? ("Mobile Top-Up — " + brand.country + " " + money(state.balance, country))
                        : ("Gift Card — " + brand.name + " " + money(state.balance, country)),
       detail: isTopup
-        ? ("Operator: " + country.name + " | Type: " + purposeById(state.purpose).label + " | Phone: " + ((($("phone").value || "").trim()) || "—"))
+        ? ("Operator: " + country.name + " | Type: " + purposeText(country, purposeById(state.purpose)).label + " | Phone: " + ((($("phone").value || "").trim()) || "—"))
         : ("Contact: " + ((($("contact").value || "").trim()) || "—")),
       price: "$" + (Math.round(totalPrice * 100) / 100).toFixed(2),
       payment: "Binance USDC"
